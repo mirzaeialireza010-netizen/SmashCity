@@ -176,7 +176,7 @@ class GameView(context: Context) : SurfaceView(context), Runnable, SurfaceHolder
         if (shake > 0f) shake = max(0f, shake - 60f * dt)
     }
 
-    private fun draw(canvas: Canvas) {
+    override fun draw(canvas: Canvas) {
         canvas.drawColor(Color.parseColor("#0a0b16"))
         val sw = canvas.width.toFloat()
         val sh = canvas.height.toFloat()
